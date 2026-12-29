@@ -16,7 +16,20 @@ I tend to learn by building things. Most of what I know today comes from problem
 
 <img src="assets/coding-banner.gif" width="100%" alt="A developer typing at two monitors overlooking the ocean at sunset">
 
-[**Portfolio**](https://shrajan-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shrajankotian/) · [Email](mailto:biruvashrajan@gmail.com) · [Instagram](https://instagram.com/Shrajannnn)
+<p align="center">
+  <a href="https://shrajan-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-A970FF?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/shrajankotian/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:biruvashrajan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-E06C45?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/Shrajannnn">
+    <img src="https://img.shields.io/badge/Instagram-D94687?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
 <img src="assets/dashboard.svg" width="100%" alt="GitHub contributions, current and longest streaks, activity and most used languages">
 
