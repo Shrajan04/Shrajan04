@@ -2,9 +2,17 @@
 
 ## <img src="assets/book.png" width="36" alt=""> About Me
 
-I started out building web apps. Then I got curious about why an AI assistant could give a convincing answer to a question the source document never addressed.
+## 📖 About Me
 
-I built [Enterprise RAG](https://github.com/Shrajan04/Enterprise_RAG) to search documents and show where each answer came from. I also tested it with questions I knew the documents couldn't answer. With **Contract Sentinel**, I took that idea into contract review. It flags clauses that conflict with a company’s rules and suggests edits for a person to review.
+Hi, I'm Shrajan Kotian, a software engineer.
+
+I started with web development, building applications and learning how things work behind the scenes. Somewhere along the way, I got curious about how LLMs work, why they sometimes get things wrong, and what I could build around them.
+
+I explored that curiosity by building a multimodal RAG platform that answers questions from documents, followed by Contract Sentinel, which reviews contracts against company policies and suggests revisions.
+
+I tend to learn by building things. Most of what I know today comes from problems I ran into while working on something else.
+
+**Still learning, still building, one block at a time.** 🧱
 
 Most of what I learn starts with something I couldn't get working the first time.
 
